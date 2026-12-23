@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="#" class="brand">Notes App</a>
+      <div class="top-actions">
+        <button type="button" id="newNoteBtn">Catatan baru</button>
+        <button type="submit" form="noteForm" class="save-button">Simpan</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <form id="noteForm" class="editor">
+        <input type="hidden" id="noteId" />
+        <input id="noteTitle" class="title-input" type="text" placeholder="Judul catatan" maxlength="90" aria-label="Judul catatan" />
+        <textarea id="noteBody" class="body-input" placeholder="Tulis catatan di sini..." aria-label="Isi catatan"></textarea>
+        <div class="editor-footer">
+          <label for="noteCategory">Kategori</label>
+          <select id="noteCategory">
+            <option>Umum</option>
+            <option>Ide</option>
+            <option>Jurnal</option>
+            <option>Kerja</option>
+            <option>Bacaan</option>
+          </select>
+          <span id="saveStatus">Belum disimpan</span>
+        </div>
+      </form>
+
+      <section class="saved-section">
+        <div class="list-heading">
+          <h2>Catatan tersimpan</h2>
+          <input id="searchInput" type="search" placeholder="Cari catatan" aria-label="Cari catatan" />
+        </div>
+        <div id="notesList" class="notes-list"></div>
+        <p id="emptyState" class="empty-state">Belum ada catatan tersimpan.</p>
+      </section>
+    </main>
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

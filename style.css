@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f4f4f4;
+  }
+  
+  button, input, textarea, select {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+  }
+  
+  button { cursor: pointer; }
+  
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background: white;
+    border-bottom: 1px solid #ccc;
+  }
+  
+  .brand {
+    color: #222;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .top-actions { display: flex; gap: 8px; }
+  .top-actions button { padding: 8px 12px; }
+  .save-button { color: white; background: #333; border: 1px solid #333; }
+  
+  .page { max-width: 950px; margin: 24px auto; padding: 0 18px; }
+  .editor { background: white; border: 1px solid #ccc; }
+  .title-input {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    box-sizing: border-box;
+    font-size: 24px;
+    border: 0;
+    border-bottom: 1px solid #ddd;
+    outline: none;
+  }
+  .body-input {
+    display: block;
+    width: 100%;
+    height: 430px;
+    padding: 16px;
+    box-sizing: border-box;
+    resize: vertical;
+    border: 0;
+    outline: none;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .editor-footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-top: 1px solid #ddd;
+    color: #555;
+    font-size: 12px;
+  }
+  .editor-footer select { padding: 4px; }
+  #saveStatus { margin-left: auto; }
+  
+  .saved-section { margin-top: 24px; }
+  .list-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .list-heading h2 { margin: 0; font-size: 18px; }
+  .list-heading input { width: 180px; padding: 7px; border: 1px solid #bbb; }
+  .notes-list { margin-top: 10px; }
+  .saved-note {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 7px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #ccc;
+  }
+  .note-open {
+    display: grid;
+    gap: 4px;
+    flex: 1;
+    padding: 0;
+    text-align: left;
+    background: transparent;
+    border: 0;
+  }
+  .note-open strong { font-size: 14px; }
+  .note-open span { overflow: hidden; color: #555; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+  .note-open small { color: #777; font-size: 11px; }
+  .delete-note { align-self: center; padding: 6px; background: #eee; border: 1px solid #bbb; }
+  .empty-state { color: #666; font-size: 13px; }
+  .toast {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    padding: 10px 14px;
+    color: white;
+    background: #333;
+    opacity: 0;
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+  .toast.show { opacity: 1; }
+  
+  @media (max-width: 600px) {
+    .topbar { padding: 10px 12px; }
+    .brand { font-size: 18px; }
+    .top-actions button { padding: 7px 8px; }
+    .page { margin-top: 14px; padding: 0 10px; }
+    .title-input { font-size: 21px; }
+    .body-input { height: 350px; }
+    .editor-footer { flex-wrap: wrap; }
+    #saveStatus { width: 100%; margin-left: 0; }
+    .list-heading { align-items: flex-start; flex-direction: column; }
+    .list-heading input { width: 100%; box-sizing: border-box; }
+  }
+  
